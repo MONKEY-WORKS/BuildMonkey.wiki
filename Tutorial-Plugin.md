@@ -28,4 +28,33 @@ Go to the folder example/example1 and type `gradle publishP2` (if using installe
 6. Eclipse must be restarted and asks for this. Acknowledge this and press the MONKEYWORKS after Eclipse is started.
 
 # The build process
+## build.gradle
+The build process is controlled by the build.gradle file. It has 4 main sections
+### buildscript
+The buildscript instruction defines plugins or dependencies and where to find it for the execution of the gradle build process. So here the BuildMonkey gradle plugins are addressed.
+`
+buildscript {
+    repositories {
+        // Uncomment for local deployment of built plugins
+        // mavenLocal()
 
+        // The BuildMonkey plugins are published here
+        maven {
+            url "https://plugins.gradle.org/m2/"
+        }
+
+        // Default repositories for all the maven dependencies of this world
+        mavenCentral()
+        jcenter()
+    }
+
+    // Get latest BuildMonkey plugins
+    dependencies {
+        classpath "de.monkeyworks.buildmonkey:gradle.p2:+"
+        classpath "de.monkeyworks.buildmonkey:gradle.p2publish:+"
+        classpath "de.monkeyworks.buildmonkey:gradle.mavenize:+"
+        classpath "de.monkeyworks.buildmonkey:gradle.dependency:+"
+        classpath "de.monkeyworks.buildmonkey:gradle.projectsetup:+"
+    }
+}
+`
