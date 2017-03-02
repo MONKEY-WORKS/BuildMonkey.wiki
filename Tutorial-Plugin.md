@@ -32,7 +32,8 @@ Go to the folder example/example1 and type `gradle publishP2` (if using installe
 The build process is controlled by the build.gradle file. It has 4 main sections
 ### buildscript
 The buildscript instruction defines plugins or dependencies and where to find it for the execution of the gradle build process. So here the BuildMonkey gradle plugins are addressed.
-`
+
+```groovy
 buildscript {
     repositories {
         // Uncomment for local deployment of built plugins
@@ -48,13 +49,13 @@ buildscript {
         jcenter()
     }
 
-    // Get latest BuildMonkey plugins
+    // Get BuildMonkey plugins
     dependencies {
-        classpath "de.monkeyworks.buildmonkey:gradle.p2:+"
-        classpath "de.monkeyworks.buildmonkey:gradle.p2publish:+"
-        classpath "de.monkeyworks.buildmonkey:gradle.mavenize:+"
-        classpath "de.monkeyworks.buildmonkey:gradle.dependency:+"
-        classpath "de.monkeyworks.buildmonkey:gradle.projectsetup:+"
+        classpath "de.monkeyworks.buildmonkey:gradle.p2:0.4"
+        classpath "de.monkeyworks.buildmonkey:gradle.p2publish:0.4.1"
+        classpath "de.monkeyworks.buildmonkey:gradle.mavenize:0.4"
+        classpath "de.monkeyworks.buildmonkey:gradle.dependency:0.4"
+        classpath "de.monkeyworks.buildmonkey:gradle.projectsetup:0.4"
     }
-}
-`
+} 
+```
