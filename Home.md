@@ -8,4 +8,4 @@ A tutorial about building a real application can be found [[here|Tutorial Applic
 
 The documentation about the plugins starts [[here|Plugins]].
 
-The architecture behind the pipeline is decibed [[here|Architecture]].
+The architecture behind the pipeline is described [[here|Architecture]].
