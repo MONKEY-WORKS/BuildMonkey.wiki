@@ -1,5 +1,28 @@
 # Purpose
 There are many plugins helping uploading maven artefacts to an maven compatible repository. The BuildMonkey plugins creating often complete repositories in Maven structure or as P2 repository. Uploading them can be a very difficult act. With this plugin it is very easy to deploy complex folder structures to an Artifactory server.
+# Declaration
+Using this plugin needs the following plugin declarations:
+```groovy
+buildscript {
+  repositories {
+    maven {
+      url "https://plugins.gradle.org/m2/"
+    }
+  }
+  dependencies {
+    classpath "de.monkeyworks.buildmonkey:artifactoryupload:0.4.1"
+  }
+}
+
+apply plugin: "de.monkeyworks.buildmonkey.ArtifactoryUploadPlugin"
+```
+or in the incubating script snippet notation:
+
+```groovy
+plugins {
+  id "de.monkeyworks.buildmonkey.ArtifactoryUploadPlugin" version "0.4.1"
+}
+```
 # Configuration
 The plugin allows you uploading different folders to any artifactory repository with one configuration. Therefore the configuration closure contains one structure per transmission. A configuration can be look like 
 ```groovy
