@@ -28,24 +28,24 @@ The plugin allows you uploading different folders to any artifactory repository 
 ```groovy
 artifactoryUploads {
     artifactoryUpload {
-        threads = '1'
-        sourceFolder = "${buildDir}/m2Repository"
-        artifactoryURL = 'https://myArtifactory.myDomain.my/artifactory'
-        repositoryPath = 'Maven/MyProject'
+        threads         = '1'
+        sourceDirectory = "${buildDir}/m2Repository"
+        artifactoryURL  = 'https://myArtifactory.myDomain.my/artifactory'
+        repositoryPath  = 'Maven/MyProject'
         credentials {
-            username = 'admin'
-            password = 'root'
+            username    = 'admin'
+            password    = 'root'
         }
     }
 
     artifactoryUpload {
-        threads = '1'
-        sourceFolder = "${buildDir}/p2Repository"
-        artifactoryURL = 'https://myArtifactory.myDomain.my/artifactory'
-        repositoryPath = 'Eclipse/MyProject'
+        threads         = '1'
+        sourceDirectory = "${buildDir}/p2Repository"
+        artifactoryURL  = 'https://myArtifactory.myDomain.my/artifactory'
+        repositoryPath  = 'Eclipse/MyProject'
         credentials {
-            username = 'admin'
-            password = 'root'
+            username    = 'admin'
+            password    = 'root'
         }
     }  
 }
