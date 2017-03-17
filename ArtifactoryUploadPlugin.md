@@ -31,7 +31,7 @@ artifactoryUploads {
         threads = '1'
         sourceFolder = "${buildDir}/m2Repository"
         artifactoryURL = 'https://myArtifactory.myDomain.my/artifactory'
-        repositoryPath = 'Maven/MyProject
+        repositoryPath = 'Maven/MyProject'
         credentials {
             username = 'admin'
             password = 'root'
@@ -42,7 +42,7 @@ artifactoryUploads {
         threads = '1'
         sourceFolder = "${buildDir}/p2Repository"
         artifactoryURL = 'https://myArtifactory.myDomain.my/artifactory'
-        repositoryPath = 'Eclipse/MyProject
+        repositoryPath = 'Eclipse/MyProject'
         credentials {
             username = 'admin'
             password = 'root'
