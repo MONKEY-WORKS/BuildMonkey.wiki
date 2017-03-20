@@ -5,5 +5,5 @@ Hierarchical
     * [[Plugins]]
         * [[ArtifactoryUploadPlugin]]
         * [[ManifestDependencyPlugin]]
-        * [[FixDependencyPlugin]]
+        * [[FixDependencyVersion]]
     * [[Tutorial Plugin]]
