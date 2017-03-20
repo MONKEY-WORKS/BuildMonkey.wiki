@@ -1,5 +1,5 @@
 # Purpose
-The maven publication plugin [maven-publish](https://docs.gradle.org/3.4.1/userguide/publishing_maven.html) creates poms with the gradle like '+' as version, if defined in this way. This will confuse the whole P2-M2 mapping, so this plugin replaces the '+' version with the version taken from the MANIFEST versions resolved by the [[ManaifestDependencyPlugin]]. If no number was found, an error message is printed and the dependency is removed from the dependecy list of the artefact pom file. This should results in an error, because the dependency was not part of the MANIFEST.MF (or build.properties) used by Eclipse.
+The maven publication plugin [maven-publish](https://docs.gradle.org/3.4.1/userguide/publishing_maven.html) creates poms with the gradle like '+' as version, if defined in this way. This will confuse the whole P2-M2 mapping, so this plugin replaces the '+' version with the version taken from the MANIFEST versions resolved by the [[ManifestDependencyPlugin]]. If no number was found, an error message is printed and the dependency is removed from the dependecy list of the artefact pom file. This should results in an error, because the dependency was not part of the MANIFEST.MF (or build.properties) used by Eclipse.
 
 # Declaration
 
