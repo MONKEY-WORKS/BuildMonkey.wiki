@@ -4,4 +4,6 @@ Hierarchical
     * [[Architecture]]
     * [[Plugins]]
         * [[ArtifactoryUploadPlugin]]
+        * [[ManifestDependencyPlugin]]
+        * [[FixDependencyPlugin]]
     * [[Tutorial Plugin]]
