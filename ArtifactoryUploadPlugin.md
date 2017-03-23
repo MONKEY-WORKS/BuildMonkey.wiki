@@ -60,7 +60,7 @@ The parameters for every artifactoryUpload configuration are:
 # Gradle tasks
 The plugin provides 2 task, but `extractArtifactoryTooling` is only used as preparation tasks for the main task. Because there is no need to configure this task or call it explicitely, there will be just a description of the `artifactoryUpload` task.
 ## artifactoryUpload
-This task can not be called directly. For each artifactoryUpload configuration there will be created a task with a sequence number. So the right call is
+This task calls severall subtask. For each artifactoryUpload configuration there will be created a task with a sequence number. You can call call them all by using `artifactoryUpload` or each on their own:
 ```groovy
 gradle artifactoryUpload_0
 gradle artifactoryUpload_n
