@@ -1,5 +1,5 @@
 # Purpose
-There are many plugins helping uploading maven artefacts to an maven compatible repository. The BuildMonkey plugins creating often complete repositories in Maven structure or as P2 repository. Uploading them can be a very difficult act. With this plugin it is very easy to deploy complex folder structures to an Artifactory server.
+There are many plugins helping uploading maven artefacts to an maven compatible repository. The BuildMonkey plugins often create complete repositories in Maven structure or as P2 repositories. Uploading them can be a very difficult act. With this plugin it is very easy to deploy complex folder structures to an Artifactory server.
 # Declaration
 Using this plugin needs the following plugin declarations:
 ```groovy
