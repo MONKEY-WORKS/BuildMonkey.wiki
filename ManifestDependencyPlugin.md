@@ -27,11 +27,12 @@ plugins {
 ```
 # Configuration
 
-The configuration is very simple. There is a property for the maven group, which makes the OSGi bundle to a maven artefact (see [[Tutorial Plugin]] and [[Architecture]]). The second parameter is a list of project patterns. Dependencies matching one of this pattern are included as project dependency and are not resolved to a maven artefact. This mechanism may be improved and changed in the near future. 
+The configuration is very simple. There is a property for the maven group, marks maven artefact as OSGi bundle (see [[Tutorial Plugin]] and [[Architecture]]), second property is the group for all mavenized OSGi bundles. The last parameter is a list of project patterns. Dependencies matching one of this pattern are included as project dependency and are not resolved to a maven artefact. This mechanism may be improved and changed in the near future. 
 
 ```groovy
 mavenDependencies {
-    mavenGroup = "buildmonkey"
+    mavenGroup = 'buildmonkey'
+    eclipseGroup = 'eclipse'
     addProjectPattern { 
         projectPattern  = 'buildmonkey.*'
         projectGroup    = 'buildmonkey'
