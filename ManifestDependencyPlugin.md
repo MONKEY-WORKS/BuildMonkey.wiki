@@ -13,7 +13,7 @@ buildscript {
     }
   }
   dependencies {
-    classpath "de.monkeyworks.buildmonkey:artifactoryupload:0.4"
+    classpath "de.monkeyworks.buildmonkey:artifactoryupload:0.4.2"
   }
 }
 
@@ -22,7 +22,7 @@ apply plugin: "de.monkeyworks.buildmonkey.ArtifactoryUploadPlugin"
 or in the incubating script snippet notation:
 ```groovy
 plugins {
-  id "de.monkeyworks.buildmonkey.ManifestDependencyPlugin" version "0.4"
+  id "de.monkeyworks.buildmonkey.ManifestDependencyPlugin" version "0.4.2"
 }
 ```
 # Configuration
@@ -40,6 +40,7 @@ mavenDependencies {
 }
 ```
 * mavenGroup - Group for OSGi artefacts origin contained in a P2 repository and transformed to a maven respository
+* eclipseGroup - Maven group for the eclipse artifacts
 * projectPattern - Regular expression for OSGi bundle names resolved as project in the same root project 
 * projectGroup - Group name used for this bundles.
 
