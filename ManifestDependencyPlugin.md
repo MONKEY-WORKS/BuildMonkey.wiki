@@ -13,7 +13,7 @@ buildscript {
     }
   }
   dependencies {
-    classpath "de.monkeyworks.buildmonkey:artifactoryupload:0.4.2"
+    classpath "de.monkeyworks.buildmonkey:artifactoryupload:0.4.4"
   }
 }
 
@@ -22,27 +22,33 @@ apply plugin: "de.monkeyworks.buildmonkey.ArtifactoryUploadPlugin"
 or in the incubating script snippet notation:
 ```groovy
 plugins {
-  id "de.monkeyworks.buildmonkey.ManifestDependencyPlugin" version "0.4.2"
+  id "de.monkeyworks.buildmonkey.ManifestDependencyPlugin" version "0.4.4"
 }
 ```
 # Configuration
 
-The configuration is very simple. There is a property for the maven group, marks maven artefact as OSGi bundle (see [[Tutorial Plugin]] and [[Architecture]]), second property is the group for all mavenized OSGi bundles. The last parameter is a list of project patterns. Dependencies matching one of this pattern are included as project dependency and are not resolved to a maven artefact. This mechanism may be improved and changed in the near future. 
+The configuration is very simple. There is a property for the maven group, marks maven artefact as OSGi bundle (see [[Tutorial Plugin]] and [[Architecture]]), second property is the group for all mavenized OSGi bundles. The last parameter is a function for the dependency resolution.
 
 ```groovy
 mavenDependencies {
     mavenGroup = 'buildmonkey'
     eclipseGroup = 'eclipse'
-    addProjectPattern { 
-        projectPattern  = 'buildmonkey.*'
-        projectGroup    = 'buildmonkey'
+
+    dependencyHandling {
+        def ids = [:]
+        def artifactId = it
+        // if artifactId needs special handling, fill the map with groupID, artifactID, version
+        return ids
     }
 }
 ```
 * mavenGroup - Group for OSGi artefacts origin contained in a P2 repository and transformed to a maven respository
 * eclipseGroup - Maven group for the eclipse artifacts
-* projectPattern - Regular expression for OSGi bundle names resolved as project in the same root project 
-* projectGroup - Group name used for this bundles.
+* dependencyHandling - Closure with the artifact name as parameter. It should return a map or null. All entries are optional, the map may be empty, if no handling is necessary. 
+   * groupId - maven group for the artefact, if it is null or an empty string, the default handling for the artefact is made
+   * artifatcId - name of the artifact, if not defined, 'it' is the default value
+   * version - version of the artifact, default is '+'
+
 
 # Gradle tasks
 
