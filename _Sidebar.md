@@ -6,5 +6,7 @@ Hierarchical
         * [[ArtifactoryUploadPlugin]]
         * [[ManifestDependencyPlugin]]
         * [[FixDependencyVersion]]
+        * [[BundlePlugin]]
+        * [[PluginTestPlugin]]
         * [[MavenizerPlugin]]
     * [[Tutorial Plugin]]
