@@ -36,8 +36,17 @@ mavenDependencies {
 
     dependencyHandling {
         def ids = [:]
-        def artifactId = it
-        // if artifactId needs special handling, fill the map with groupID, artifactID, version
+        // if artifactId needs special handling, fill the map with groupID, artifactID, version like:
+        if(it.matches("de\\.monkeyworks(\\..*)")) {
+            ids['groupId'] = 'de.monkeyworks.buildMonkey'
+            ids['version'] = project.version
+        }
+        // or redirect complete dependency:
+        else if (it.equals('org.junit') || it.equals('junit')) {
+            ids['groupId'] = 'junit'
+            ids['artifactId'] = 'junit'
+            ids['version'] = '4.+'
+        }
         return ids
     }
 }
