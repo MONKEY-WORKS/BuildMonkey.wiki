@@ -28,7 +28,7 @@ plugins {
 ```
 # Configuration
 
-The configuration is similar to [[MavenDependencyPlugin]]. It may be joind to one definition in the future. The
+The configuration is similar to [[ManifestDependencyPlugin]]. It may be joind to one definition in the future. The
 differences are an eclipse target platform, which contains the Eclipse and 3rd party dependencies and the definition of an Eclipse as base for the test environment.
 
 ```groovy
