@@ -17,7 +17,7 @@ buildscript {
   }
 }
 
-apply plugin: "de.monkeyworks.buildmonkey.ArtifactoryUploadPlugin"
+apply plugin: "de.monkeyworks.buildmonkey.ManifestDependencyPlugin"
 ```
 or in the incubating script snippet notation:
 ```groovy
