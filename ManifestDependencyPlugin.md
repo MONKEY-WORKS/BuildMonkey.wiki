@@ -13,7 +13,7 @@ buildscript {
     }
   }
   dependencies {
-    classpath "de.monkeyworks.buildmonkey:gradle.dependency:0.4.4"
+    classpath "de.monkeyworks.buildmonkey:gradle.dependency:0.4.5"
   }
 }
 
@@ -22,7 +22,7 @@ apply plugin: "de.monkeyworks.buildmonkey.ManifestDependencyPlugin"
 or in the incubating script snippet notation:
 ```groovy
 plugins {
-  id "de.monkeyworks.buildmonkey.ManifestDependencyPlugin" version "0.4.4"
+  id "de.monkeyworks.buildmonkey.ManifestDependencyPlugin" version "0.4.5"
 }
 ```
 # Configuration
