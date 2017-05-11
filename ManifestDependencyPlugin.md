@@ -30,7 +30,7 @@ plugins {
 The configuration is very simple. There is a property for the maven group, marks maven artefact as OSGi bundle (see [[Tutorial Plugin]] and [[Architecture]]), second property is the group for all mavenized OSGi bundles. The last parameter is a function for the dependency resolution.
 
 ```groovy
-mavenDependencies {
+manifestDependencies {
     mavenGroup = 'buildmonkey'
     eclipseGroup = 'eclipse'
 
