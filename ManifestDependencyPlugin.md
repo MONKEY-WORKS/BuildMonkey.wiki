@@ -22,7 +22,7 @@ apply plugin: "de.monkeyworks.buildmonkey.ManifestDependencyPlugin"
 or in the incubating script snippet notation:
 ```groovy
 plugins {
-  id "de.monkeyworks.buildmonkey.ManifestDependencyPlugin" version "0.4.5"
+  id "de.monkeyworks.buildmonkey.ManifestDependencyPlugin" version "0.4.6"
 }
 ```
 # Configuration
