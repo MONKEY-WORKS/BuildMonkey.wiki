@@ -1,3 +1,6 @@
+# Compatibility
+At this moment, the plugin works only for Gradle 3.4. We will work on making it compatible with higher Gradle versions too.
+
 # Purpose
 This plugin is the completion of the [[TestDefinitionPlugin]] and acts on the test project level. It uses the prepared
 target platform from the [[TestDefinitionPlugin]] and expands it with the test bundle, the bundle ot test and all dependencis of them.
