@@ -8,5 +8,7 @@ Hierarchical
         * [[FixDependencyVersion]]
         * [[TestDefinitionPlugin]]
         * [[PluginTestPlugin]]
+        * [[UITestDefinitionPlugin]]
+        * [[UiTestPlugin]]
         * [[MavenizerPlugin]]
     * [[Tutorial Plugin]]

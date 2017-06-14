@@ -16,3 +16,5 @@ This incubating category contains the plugin working with or creating Eclipse RC
 * [[ProductPublishPlugin]]: Creates a product from the product definition. This plugin is under development at this time !
 * [[TestDefinitionPlugin]]: Defines a test environment for integration tests of Eclipse plugins
 * [[PluginTestPlugin]]: Defines a bundle as plugin test bundle
+* [[UITestDefinitionPlugin]]: Defines a test environment for swtbot ui tests of Eclipse plugins
+* [[UiTestPlugin]]: Defines a bundle as swtbot ui test bundle

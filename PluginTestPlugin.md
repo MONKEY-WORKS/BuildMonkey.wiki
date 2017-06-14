@@ -16,7 +16,7 @@ buildscript {
     }
   }
   dependencies {
-    classpath "de.monkeyworks.buildmonkey:gradle.pde:0.4.4"
+    classpath "de.monkeyworks.buildmonkey:gradle.pde:0.4.16"
   }
 }
 
@@ -25,7 +25,7 @@ apply plugin: 'de.monkeyworks.buildmonkey.pde.PluginTestPlugin'
 or in the incubating script snippet notation:
 ```groovy
 plugins {
-  id "de.monkeyworks.buildmonkey.pde.PluginTestPlugin" version "0.4.4"
+  id "de.monkeyworks.buildmonkey.pde.PluginTestPlugin" version "0.4.16"
 }
 ```
 # Configuration
@@ -54,7 +54,7 @@ subprojects {
 }
 ```
 * fragmentHost - Name of the bundle to test. This bundle must also be referenced from the MANIFEST.MF as Fragment-Host to run the test from Eclipse if wanted.
-* applicationName - Application to start. ```coretestapplication``` starts an eclipse without GUI, ```uitestapplication``` does the same for UI tests.
+* applicationName - Application to start. ```coretestapplication``` starts an eclipse without GUI.
 * optionsFile - File with the line ```${fragmentHost}/debug = true```, if remote debuggin from an IDE should be enabled.
 * consoleLog - Turns on the log output to console if true.
 * debug - Turns on remote debugging if true.

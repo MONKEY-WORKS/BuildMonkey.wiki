@@ -14,7 +14,7 @@ buildscript {
     }
   }
   dependencies {
-    classpath "de.monkeyworks.buildmonkey:gradle.pde:0.4.4"
+    classpath "de.monkeyworks.buildmonkey:gradle.pde:0.4.16"
   }
 }
 
@@ -23,7 +23,7 @@ apply plugin: 'de.monkeyworks.buildmonkey.pde.TestDefinitionPlugin'
 or in the incubating script snippet notation:
 ```groovy
 plugins {
-  id "de.monkeyworks.buildmonkey.pde.TestDefinitionPlugin" version "0.4.4"
+  id "de.monkeyworks.buildmonkey.pde.TestDefinitionPlugin" version "0.4.16"
 }
 ```
 # Configuration
@@ -38,9 +38,9 @@ pluginTestBuild {
     //optional: eclipseVersion=
     //optional: launcherVersion=
 
-    targetDefinition = file('../Product-Platforms/hmi.commons.target/hmi.commons.target')
+    targetDefinition = file('path/to/my/fancy/targetplatform/my.fancy.target')
     
-    mavenGroup = 'romijo'
+    mavenGroup = 'buildmonkey'
     p2Group = 'eclipse'
     
     dependencyHandling {
