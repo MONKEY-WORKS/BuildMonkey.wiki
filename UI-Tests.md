@@ -12,7 +12,8 @@ BuildMonkey works from the Eclipse perspective, so UI tests are just additional 
 
 BuildMonkey expects a runnable application. It may be useful separating some UI tests in different bundles and execute them in clean environments. For this reason the definition of the application must be done at the root project using the [[UITestDefinitionPlugin]]. The plugin will download or copy the application into the build folder of the root project and installs the target platform (with the UI test features and there dependencies). This features can be built with BuildMonkey tooling, especially [[P2DeployerPlugin]]. This prepared application is the base for each test run.
 
-The execution of the tests happens on project level. This can be the ui test bundle, but must not be, because the tests are taken from the bundle defined in the [[UiTestPlugin]] configuration. The plugin will prepare the application inside the bundle and execute the gien test class. Unfortunally the eclipse runner for swt bot tests does not support multiple classes, so this class must be a test suite defining the test cases and test suites to execute. After the definition the tests can be run easily with ```groovy
+The execution of the tests happens on project level. This can be the ui test bundle, but must not be, because the tests are taken from the bundle defined in the [[UiTestPlugin]] configuration. The plugin will prepare the application inside the bundle and execute the gien test class. Unfortunally the eclipse runner for swt bot tests does not support multiple classes, so this class must be a test suite defining the test cases and test suites to execute. After the definition the tests can be run easily with 
+```groovy
 gradle uiTest
 ``` 
 from the root project.
