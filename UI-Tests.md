@@ -1,4 +1,4 @@
-# What we understand (and support) as UI test?
+# What do we understand (and support) as UI test?
 
 There are many ways testing an application from a user perspective. Manually testing means start the application and work with it. There may be checklist or scenarios to process, but this kind of tests is not failure safe, because the developer knows the weak points of an application and the workarounds for them. A better way is the automatically testing of the application. 
 
@@ -6,7 +6,7 @@ In the Java universe exit a lot of test frameworks for Java based applications. 
 
 For more information about SWTbot please take a look to the official documentation at [Eclipse SWTbot](http://www.eclipse.org/swtbot/).
 
-# How we support SWTbot tests?
+# How do we support SWTbot tests?
 
 BuildMonkey works from the Eclipse perspective, so UI tests are just additional OSGi bundles for the application and are processed by a special executor. If you want develop UI tests with SWTbot, do it from Eclipse and with the Eclipse tooling. UI tests bundles should not be part of the application but can be part of the target platform for easy overall access. If the tests running from Eclipse, then BuildMonkey can help you to make them executable in CI environments over Gradle.
 
@@ -14,7 +14,8 @@ BuildMonkey expects a runnable application. It may be useful separating some UI 
 
 The execution of the tests happens on project level. This can be the ui test bundle, but must not be, because the tests are taken from the bundle defined in the [[UiTestPlugin]] configuration. The plugin will prepare the application inside the bundle and execute the gien test class. Unfortunally the eclipse runner for swt bot tests does not support multiple classes, so this class must be a test suite defining the test cases and test suites to execute. After the definition the tests can be run easily with ```groovy
 gradle uiTest
-``` from the root project.
+``` 
+from the root project.
 
 # Example layout
 
@@ -46,7 +47,11 @@ The sample project has the following layout
 |	 |-settings.gradle
 
 ```
-This means, the ui tests are a feature which will be deployed in a local p2 repository using [[P2PDeployerPlugin]] with ```gradlew p2Publish```. This tests will be executed inside the product 'MyApp', which was built in the build folder of 'de.buildmonkey.myapp.product'.
+This means, the ui tests are a feature which will be deployed in a local p2 repository using [[P2PDeployerPlugin]] with 
+```
+gradlew p2Publish
+```
+This tests will be executed inside the product 'MyApp', which was built in the build folder of 'de.buildmonkey.myapp.product'.
 
 # Example Gradle scripts
 
