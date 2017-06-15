@@ -33,20 +33,19 @@ The sample project has the following layout
 |
 |-product-myapp
 |    |
-|	 |-de.buildmonkey.myapp.target
+|    |-de.buildmonkey.myapp.target
 |    |    |
 |    |    |-my.fancy.target
-|	 |-de.buildmonkey.myapp.product
+|    |-de.buildmonkey.myapp.product
 |    |    |
 |    |    |-build
 |    |    |    |
 |    |    |    |-MyApp-win32.zip
 |    |    |    |-MyApp-linux.tar.gz
 |    |    |    |-MyApp-macosx.tar.gz
-|	 |-de.buildmonkey.myapp.feature
-|	 |-build.gradle
-|	 |-settings.gradle
-
+|    |-de.buildmonkey.myapp.feature
+|    |-build.gradle
+|    |-settings.gradle
 ```
 This means, the ui tests are a feature which will be deployed in a local p2 repository using [[P2PDeployerPlugin]] with 
 ```
