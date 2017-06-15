@@ -2,6 +2,10 @@ Hierarchical
 
 * [[Home]]
     * [[Architecture]]
+    * [[Philosophy]]
+        * [[Components of an Eclipse RCP project]]
+        * [[Plugin tests]]
+        * [[UI tests]]
     * [[Plugins]]
         * [[ArtifactoryUploadPlugin]]
         * [[ManifestDependencyPlugin]]

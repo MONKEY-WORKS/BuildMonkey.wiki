@@ -33,11 +33,11 @@ subprojects {
 
       apply plugin: 'de.monkeyworks.buildmonkey.pde.UiTestPlugin'
 
-      pluginTest {
+      uiTest {
           applicationName 'org.eclipse.swtbot.eclipse.junit.headless.swtbottestapplication'
-          application 'de.monkeyworks.buildmonkey.application.Application'
-          testClass 'de.monkeyworks.buildmonkey.uitest.UITests'
-          testBundle 'de.monkeyworks.buildmonkey.uitest'
+          application 'de.buildmonkey.application.Application'
+          testClass 'de.buildmonkey.uitest.UITests'
+          testBundle 'de.buildmonkey.uitest'
           product 'Product.product'
           consoleLog true
           debug false
