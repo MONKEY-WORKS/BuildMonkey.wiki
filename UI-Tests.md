@@ -47,7 +47,7 @@ The sample project has the following layout
 |    |-build.gradle
 |    |-settings.gradle
 ```
-This means, the ui tests are a feature which will be deployed in a local p2 repository using [[P2PDeployerPlugin]] with 
+This means, the ui tests are a feature which will be deployed in a local p2 repository using [[P2DeployerPlugin]] with 
 ```
 gradlew p2Publish
 ```
