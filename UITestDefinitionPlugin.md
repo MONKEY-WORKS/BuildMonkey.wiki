@@ -13,7 +13,7 @@ buildscript {
     }
   }
   dependencies {
-    classpath "de.monkeyworks.buildmonkey:gradle.pde:0.4.16"
+    classpath "de.monkeyworks.buildmonkey:gradle.pde:0.4.18"
   }
 }
 
@@ -22,7 +22,7 @@ apply plugin: 'de.monkeyworks.buildmonkey.pde.UITestDefinitionPlugin'
 or in the incubating script snippet notation:
 ```groovy
 plugins {
-  id "de.monkeyworks.buildmonkey.pde.UITestDefinitionPlugin" version "0.4.16"
+  id "de.monkeyworks.buildmonkey.pde.UITestDefinitionPlugin" version "0.4.18"
 }
 ```
 # Configuration
