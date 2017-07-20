@@ -24,7 +24,7 @@ or in the incubating script snippet notation:
 
 ```groovy
 plugins {
-  id "de.monkeyworks.buildmonkey.FixDependencyVersion" version "0.4"
+  id "de.monkeyworks.buildmonkey.FixDependencyVersion" version "0.4.1"
 }
 ```
 
