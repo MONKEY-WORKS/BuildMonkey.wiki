@@ -51,11 +51,11 @@ buildscript {
 
     // Get BuildMonkey plugins
     dependencies {
-        classpath "de.monkeyworks.buildmonkey:gradle.p2:0.4"
-        classpath "de.monkeyworks.buildmonkey:gradle.p2publish:0.4.1"
-        classpath "de.monkeyworks.buildmonkey:gradle.mavenize:0.4"
-        classpath "de.monkeyworks.buildmonkey:gradle.dependency:0.4"
-        classpath "de.monkeyworks.buildmonkey:gradle.projectsetup:0.4"
+        classpath "de.monkeyworks.buildmonkey:gradle.p2:0.4.2"
+        classpath "de.monkeyworks.buildmonkey:gradle.p2publish:0.4.12"
+        classpath "de.monkeyworks.buildmonkey:gradle.mavenize:0.4.1"
+        classpath "de.monkeyworks.buildmonkey:gradle.dependency:0.4.11"
+        classpath "de.monkeyworks.buildmonkey:gradle.projectsetup:0.4.1"
     }
 } 
 ```
