@@ -13,7 +13,7 @@ buildscript {
     }
   }
   dependencies {
-    classpath "de.monkeyworks.buildmonkey:gradle.projectsetup:0.4"
+    classpath "de.monkeyworks.buildmonkey:gradle.projectsetup:0.4.1"
   }
 }
 
