@@ -11,7 +11,7 @@ buildscript {
     }
   }
   dependencies {
-    classpath "de.monkeyworks.buildmonkey:gradle.mavenize:0.4"
+    classpath "de.monkeyworks.buildmonkey:gradle.mavenize:0.4.1"
   }
 }
 
@@ -21,7 +21,7 @@ or in the incubating script snippet notation:
 
 ```groovy
 plugins {
-  id "de.monkeyworks.buildmonkey.mavenizer.MavenizerPlugin" version "0.4"
+  id "de.monkeyworks.buildmonkey.mavenizer.MavenizerPlugin" version "0.4.1"
 }
 ```
 # Configuration
