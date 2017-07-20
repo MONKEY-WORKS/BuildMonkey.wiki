@@ -73,7 +73,7 @@ buildscript {
 		maven { url 'https://plugins.gradle.org/m2/' }
 	}
 	dependencies {
-        classpath "de.monkeyworks.buildmonkey:gradle.dependency:0.4.10"
+        classpath "de.monkeyworks.buildmonkey:gradle.dependency:0.4.11"
         classpath "de.monkeyworks.buildmonkey:gradle.pde:0.4.16"
 	}
 }
